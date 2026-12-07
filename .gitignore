@@ -1,0 +1,7 @@
+
+config.local.php
+.env
+test_connection.php
+.DS_Store
+Thumbs.db
+ca.pem
