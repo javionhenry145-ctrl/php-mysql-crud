@@ -26,3 +26,11 @@ if (!mysqli_real_connect(
 
 ?>
 git add config.php .gitignore
+$caFile = file_exists('/etc/secrets/ca.pem')
+    ? '/etc/secrets/ca.pem'
+    : __DIR__ . '/ca.pem';
+
+$link = mysqli_init();
+
+mysqli_options($link, MYSQLI_OPT_SSL_VERIFY_SERVER_CERT, true);
+mysqli_ssl_set($link, null, null, $caFile, null, null);

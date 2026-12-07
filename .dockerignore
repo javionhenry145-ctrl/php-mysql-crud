@@ -1,0 +1,5 @@
+ca.pem
+config.local.php
+.env
+test_connection.php
+.git
